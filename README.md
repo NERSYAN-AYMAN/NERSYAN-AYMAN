@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi 👋 I'm Nersyan
 
-<!--
-**NERSYAN-AYMAN/NERSYAN-AYMAN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Smart Systems Engineer 🤖
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
+- 🎓 Smart Systems Engineering background
+- 🤖 Interested in AI, IoT, and Embedded Systems
+- ⚙️ Passionate about building intelligent automation systems
+- 📍 Based in Jordan
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Skills
+- Python
+- C / C++
+- Embedded Systems
+- IoT Basics
+- Machine Learning (learning)
+
+## 📌 Goals
+- Build real-world AI & IoT projects
+- Contribute to open-source
+- Gain experience in smart systems industry
+
+## 📫 Contact
+www.linkedin.com/in/nersyan-almoheisen-intelligent-systems-eng
+
